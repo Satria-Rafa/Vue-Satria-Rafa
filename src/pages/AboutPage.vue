@@ -8,7 +8,7 @@
     <div class="cerita">
       <h1>Cerita Kami</h1>
       <p>
-        Setelah bosan menjadi pahlawan, kami para Avengers memilih mencoba dunia
+        Setelah berhasil mengalahkan biji ungu, kami para Avengers memilih mencoba dunia
         teknologi di SMK Yadika Soreang. Mereka membuat aplikasi online shop
         yang menjual berbagai barang luar angkasa dan tidak tersedia di toko
         biasa. Kini, kami menggunakan kemampuan masing-masing untuk

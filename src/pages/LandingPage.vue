@@ -6,6 +6,13 @@
       <RouterLink to="/product" class="btn-grad">Lihat Produk</RouterLink>
     </div>
 
+    <div class="video">
+      <video controls autoplay width="480" muted loop> 
+      <source src="/video/promo-toko.mp4" type="video/mp4" /> 
+      Browser kamu tidak mendukung pemutaran video. 
+    </video> 
+    </div>
+
     <div class="fitur">
       <div class="box">
         <p>📈</p>
@@ -103,5 +110,17 @@
   text-align: center;
   padding: 20px;
   margin: 30px 0;
+}
+
+.video {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.video video {
+  margin-top: 16px; 
+  border-radius: 10px; 
+  display: block; 
 }
 </style>
