@@ -1,4 +1,3 @@
-src/components/ProductCard.vue (bagian script)
 <script setup>
 import { ref } from "vue";
 
