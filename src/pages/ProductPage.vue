@@ -71,7 +71,7 @@ const daftarProduk = [
       <h1>Produk Kami</h1>
     </div>
 
-    <div class="grid">
+    <div class="mt-24 flex flex-wrap justify-center gap-4">
       <ProductCard
         v-for="produk in daftarProduk"
         :key="produk.id"
@@ -82,12 +82,3 @@ const daftarProduk = [
     </div>
   </main>
 </template>
-
-<style scoped>
-.grid {
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-</style>

@@ -21,17 +21,34 @@ function tambahKeKeranjang(nama) {
 </script>
 
 <template>
-  <div class="card">
-    <img :src="gambar" :alt="nama" @click="bukaPreview(gambar)" />
+  <div
+    class="flex flex-col justify-center w-[400px] my-10 p-[14px] text-center rounded-[10px] shadow-[0_8px_25px_rgba(30,42,94,0.12)]"
+  >
+    <img
+      :src="gambar"
+      :alt="nama"
+      @click="bukaPreview(gambar)"
+      class="w-full h-[300px] rounded-[6px] cursor-pointer object-cover"/>
+
     <h3>{{ nama }}</h3>
+
     <p>Rp {{ harga.toLocaleString("id-ID") }}</p>
-    <button @click="tambahKeKeranjang(nama)" class="btn-grad">
+
+    <button
+      @click="tambahKeKeranjang(nama)"
+      class="btn-grad">
       Tambah ke Keranjang
     </button>
   </div>
 
-  <div v-if="gambarDipilih" class="preview-overlay" @click="tutupPreview">
-    <img :src="gambarDipilih" class="preview-besar" />
+  <div
+    v-if="gambarDipilih"
+    class="fixed top-0 left-0 w-full h-full bg-black/70 flex items-center justify-center cursor-zoom-out"
+    @click="tutupPreview">
+    <img
+      :src="gambarDipilih"
+      class="max-w-[80%] max-h-[80%] rounded-[8px]"
+    />
   </div>
 </template>
 
